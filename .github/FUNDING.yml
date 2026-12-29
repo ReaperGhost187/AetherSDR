@@ -2,3 +2,6 @@
 # Site funding story: https://www.aethersdr.com/#sponsor (add as `custom:`
 # once the domain cutover is live — it currently redirects back to GitHub).
 open_collective: aethersdr
+
+# Optional support for the maintainer of this fork; upstream funding remains above.
+ko_fi: reaperghost187
